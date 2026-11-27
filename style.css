@@ -1,0 +1,51 @@
+/* Navigation Container - Position */
+.nav-container {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 1030;
+}
+
+/* Hamburger Button - Appearance */
+.nav-container button {
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* Hamburger Icon - Size and Color */
+.nav-container .bi-list {
+    font-size: 28px;
+    color: #F0DAB3;
+}
+
+/* Hamburger Button - Hover Effect */
+.nav-container button:hover {
+    background-color: #3B373A;
+    border-radius: 8px;
+}
+
+/* Hamburger Button - Keyboard Focus */
+.nav-container button:focus-visible {
+    outline: 2px solid #E5BF86;
+    outline-offset: 3px;
+}
+
+/* Entrance Scene */
+#entrance {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("images/entrance-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}

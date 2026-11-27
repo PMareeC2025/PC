@@ -9,12 +9,14 @@ to host my personal projects, the html source code.
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewpoint"
+    <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
     <!-- Bootstrap Add-in -->
         <link
             href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
             rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <title>Patience</title>
 
     <!-- Personal CSS source - style.css -->
@@ -24,20 +26,67 @@ to host my personal projects, the html source code.
 </head>
 
 <body>
-    <header>
-        <h1>My Portfolio</h1>
-    </header>
+
+<div class="nav-container">
+    <!-- Navigation Menu -->
+    <button type="button"
+            title="Menu"
+            aria-label="Open menu"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#portfolioMenu"
+            aria-controls="portfolioMenu">
+        <i class="bi bi-list"></i>
+    </button>
+</div>
+
+<!-- Offcanvas Navigation Menu -->
+<div class="offcanvas offcanvas-end"
+    tabindex="-1"
+    id="portfolioMenu"
+    aria-labelledby="portfolioMenuLabel">
+
+    <!-- Menu Header -->
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title"
+            id="portfolioMenuLabel">
+            Menu
+        </h5>
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+        </button>
+    </div>
+
+    <!-- Menu Links -->
+        <div class="offcanvas-body">
+            <nav aria-label="Main navigation">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
 
     <main>
-        <section id="projects">
-            <h2>My Projects</h2>
-            <p>Welcome to my portfolio!</p>
+        <!-- Entrance Scene -->
+        <section id="entrance">
         </section>
     </main>
-
-    <footer>
-        <p>Built by: Patience Chowning</p>
-    </footer>
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
     </script>
