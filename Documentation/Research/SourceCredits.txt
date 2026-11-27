@@ -104,3 +104,15 @@ Source: amazon.com
 Accessed: November 18, 2026
 License: Not verified — reference only (Commercial product image)
 Research purpose: Warm task lighting, brass and emerald glass materials, and dark academia desk styling.
+
+ENTRANCE BACKGROUND ILLUSTRATION:
+ChatGPT (AI-generated illustration):
+Tool: OpenAI ChatGPT (GPT-6), Image Generation
+Date: November 27, 2026
+Title: Moonlit Cottage Garden Entrance
+Purpose: Generated a custom, hand-painted, anime-inspired exterior illustration for the interactive portfolio's entrance scene.
+The image was created using the original Figma entrance mockup and established moodboard as design references,
+incorporating the Midnight Study color palette, warm ambient lighting, and cinematic nighttime atmosphere.
+Usage: Serves as the primary background image for the portfolio's interactive entrance. Additional animation layers,
+including swaying foliage, chimney smoke, and fireflies, will be implemented using CSS, JavaScript, and GSAP.
+Source: Original AI-generated artwork created through OpenAI ChatGPT for this project.
