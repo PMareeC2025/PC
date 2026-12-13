@@ -1,5 +1,16 @@
 const fireflies = gsap.utils.toArray(".firefly");
 
+const leaf = document.querySelector(".leaf");
+
+gsap.to(leaf, {
+    transformOrigin: "0% 100%",
+    rotation: 50,
+    duration: 3,
+    ease: "sine.inOut",
+    yoyo: true,
+    repeat: -1
+});
+
 const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
 ).matches;

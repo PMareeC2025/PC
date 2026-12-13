@@ -116,3 +116,15 @@ incorporating the Midnight Study color palette, warm ambient lighting, and cinem
 Usage: Serves as the primary background image for the portfolio's interactive entrance. Additional animation layers,
 including swaying foliage, chimney smoke, and fireflies, will be implemented using CSS, JavaScript, and GSAP.
 Source: Original AI-generated artwork created through OpenAI ChatGPT for this project.
+
+LEAF ILLUSTRATION:
+ChatGPT (AI-generated illustration):
+Tool: OpenAI ChatGPT (GPT-6), Image Generation
+Date: December 13, 2026
+Title: Golden Olive Leaf Illustration
+Purpose: Generated a custom, realistic leaf illustration to better match the foliage in the interactive portfolio’s entrance scene.
+The image was created using the entrance background illustration and a close-up sample leaf from the tree as visual references,
+incorporating the warm olive-gold tones, painterly texture, and soft nighttime lighting present in the original scene.
+Usage: Serves as a decorative animated leaf asset for the portfolio’s entrance scene. The leaf will be positioned individually
+and animated using CSS, JavaScript, and GSAP to create subtle swaying foliage effects.
+Source: Original AI-generated artwork created through OpenAI ChatGPT for this project.
