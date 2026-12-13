@@ -72,20 +72,16 @@ body {
 .leaf {
     position: absolute;
 
-    width: 30px;
-    height: 27px;
+    width: 33px;
+    height: 74px;
 
-    border-top-left-radius: 100%;
-    border-top-right-radius: 0%;
-    border-bottom-right-radius: 100%;
-    border-bottom-left-radius: 0%;
+    background-image: url("images/leaf.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 
-    top: 1%;
-    left: -0%;
-    rotate: 72deg;
-
-    background-color: #555e36;
-    opacity: 0.9;
+    top: 0%;
+    left: 44%;
 
     pointer-events: none;
 }
