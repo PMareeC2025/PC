@@ -1,19 +1,43 @@
 const fireflies = gsap.utils.toArray(".firefly");
 
-const leaf = document.querySelector(".leaf");
-
-gsap.to(leaf, {
-    transformOrigin: "50% 0%",
-    rotation: 8,
-    duration: 2,
-    ease: "sine.inOut",
-    yoyo: true,
-    repeat: -1
-});
+const leaves = document.querySelectorAll(".leaf");
 
 const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
 ).matches;
+
+// Smoke Animation
+const smoke = document.querySelectorAll(".smoke");
+
+smoke.forEach((particle) => {
+    gsap.to(particle, {
+        keyframes: {
+            "0%":   { y: 0, scale: 3, opacity: 0 },
+            "25%":  { opacity: 0.5 },
+            "35%":  { opacity: 0.4 },
+            "50%":  { opacity: 0.3 },
+            "60%":  { opacity: 0.32 },
+            "75%":  { opacity: 0.25 },
+            "100%": { y: -70, scale: 1.5, opacity: 0 },
+            easeEach: "sine.inOut"
+        },
+        repeat: -1,
+        duration: 8,
+        ease: "none"
+    }).progress(Math.random());
+});
+
+// Leaf Animation
+leaves.forEach((leaf) => {
+    gsap.to(leaf, {
+        rotationY: () => gsap.utils.random(30, -5),
+        rotationX: () => gsap.utils.random(20, -50),
+        duration: 2,
+        ease: "sine.inOut",
+        yoyo: true,
+        repeat: -1
+    });
+});
 
 fireflies.forEach((firefly, index) => {
 
@@ -46,10 +70,6 @@ fireflies.forEach((firefly, index) => {
         opacity: brightness
     });
 
-    if (reducedMotion) {
-        return;
-    }
-
     // Floating movement
     gsap.to(firefly, {
         x: () => gsap.utils.random(-70, 70),
@@ -72,3 +92,12 @@ fireflies.forEach((firefly, index) => {
         ease: "sine.inOut"
     });
 });
+
+// lightweight level editor
+const editor = document.querySelector("#entrance");
+editor.addEventListener("click", (e) => {
+    const rect = editor.getBoundingClientRect();
+    const left = ((e.clientX - rect.left) / rect.width) * 100;
+    const top = ((e.clientY - rect.top) / rect.height) * 100;
+    console.log("Relative position in % left, top: ", left.toFixed(2), top.toFixed(2));
+})

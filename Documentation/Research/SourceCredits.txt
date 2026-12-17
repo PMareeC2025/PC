@@ -128,3 +128,13 @@ incorporating the warm olive-gold tones, painterly texture, and soft nighttime l
 Usage: Serves as a decorative animated leaf asset for the portfolio’s entrance scene. The leaf will be positioned individually
 and animated using CSS, JavaScript, and GSAP to create subtle swaying foliage effects.
 Source: Original AI-generated artwork created through OpenAI ChatGPT for this project.
+
+LEAF ILLUSTRATION #2:
+ChatGPT (AI-generated illustration):
+Tool: OpenAI ChatGPT, Image Generation
+Date: December 13, 2026
+Title: Golden-Lit Broadleaf Illustration
+Purpose: Generated a custom, hand-painted, anime-inspired leaf illustration to introduce additional variation in the interactive portfolio's entrance foliage.
+The image was created using a close-up sample of the original entrance background foliage as a visual reference, incorporating warm golden highlights, muted olive-green tones, natural leaf veins, and painterly textures.
+Usage: Serves as an additional decorative foliage asset for the portfolio's entrance scene. Individual positioning, rotation, lighting adjustments, and subtle swaying animations will be implemented using CSS, JavaScript, and GSAP.
+Source: Original AI-generated artwork created through OpenAI ChatGPT for this project.

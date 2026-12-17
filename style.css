@@ -1,10 +1,15 @@
 /* Navigation Container - Position */
 .nav-container {
     position: fixed;
-    top: 24px;
-    right: 24px;
-    z-index: 1030;
+    top: 17px;
+    right: 15px;
+    z-index: 1050;
 }
+
+.main-navigation {
+    background-color: rgba(153, 147, 152, 0.453);
+}
+
 
 /* Hamburger Button - Appearance */
 .nav-container button {
@@ -22,7 +27,7 @@
 
 /* Hamburger Button - Hover Effect */
 .nav-container button:hover {
-    background-color: #3B373A;
+    background-color: #11100e;
     border-radius: 8px;
 }
 
@@ -30,6 +35,26 @@
 .nav-container button:focus-visible {
     outline: 2px solid #E5BF86;
     outline-offset: 3px;
+}
+
+.main-navigation .offcanvas-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:rgb(253, 225, 160);
+    font-size: 40px;
+}
+
+.main-navigation .nav-link {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:rgb(217, 198, 153);
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.main-navigation .nav-link:hover {
+    color: #E9CA7C;
+    transform: translateX(8px);
+    text-shadow: 0 0 12px #E9CA7C88;
 }
 
 /* Entrance Scene */
@@ -49,6 +74,7 @@
 body {
     margin: 0;
     padding: 0;
+
 }
 
 /* Firefly */
@@ -71,17 +97,148 @@ body {
 /* Leaf */
 .leaf {
     position: absolute;
+    transform-origin: 50% 0%;
+    pointer-events: none;
+}
 
-    width: 33px;
-    height: 74px;
-
-    background-image: url("images/leaf.png");
+.leaf-image {
+    width: 100%;
+    height: 100%;
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
+    background-image: url("images/leaf.png");
 
-    top: 0%;
-    left: 44%;
+    transform-origin: 50% 0%;
+}
+
+.leaf-1 {
+    width: 33px;
+    height: 74px;
+    left: 52.75%;
+    top: 7.56%;
+}
+
+.leaf-1 .leaf-image {
+    rotate: 7deg brightness(70%) opacity(70%) hue-rotate(-10deg);
+}
+
+.leaf-2 {
+    width: 33px;
+    height: 74px;
+    left: 52.77%;
+    top: 9.71%;
+}
+
+.leaf-2 .leaf-image {
+    rotate: 97deg;
+    filter: brightness(70%) opacity(70%) hue-rotate(-10deg);
+}
+
+.leaf-3 {
+    width: 33px;
+    height: 74px;
+    left: 44.21%;
+    top: 2.7%;
+}
+
+.leaf-3 .leaf-image {
+    rotate: 90deg;
+    filter: brightness(57%) opacity(90%) hue-rotate(-10deg);
+}
+
+.leaf-4 {
+    width: 46px;
+    height: 80px;
+    left: 13.01%;
+    top: 5.63%;
+}
+
+.leaf-4 .leaf-image {
+    rotate: 9deg;
+    filter: brightness(79%) opacity(77%) hue-rotate(-10deg);
+}
+
+.leaf-5 {
+    width: 25px;
+    height: 70px;
+    left: 21.59%;
+    top: 21.36%;
+}
+
+.leaf-5 .leaf-image {
+    rotate: 20deg;
+    filter: brightness(110%) hue-rotate(-10deg) opacity(75%);
+}
+
+.leaf-6 {
+    width: 30px;
+    height: 70px;
+    left: 67.77%;
+    top: 10.85%;
+}
+
+.leaf-6 .leaf-image {
+    rotate: 20deg;
+    filter: brightness(41%) hue-rotate(9deg) opacity(70%);
+}
+
+.leaf-image-2 {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("images/leaf-2.png");
+
+    transform-origin: 0% 80%;
+}
+
+.leaf-7 {
+    width: 70px;
+    height: 70px;
+    left: 18.25%;
+    top: 81%;
+}
+
+.leaf-7 .leaf-image-2 {
+    rotate:49deg;
+    filter: brightness(80%) hue-rotate(0deg) grayscale(0%) sepia(30%) opacity(90%);
+}
+
+.smoke {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+
+    left: 36.65%;
+    top: 5%;
 
     pointer-events: none;
+    background-color: rgba(167, 166, 166, 0.656);
+    filter: blur(4px);
+}
+
+.doorknob {
+    width: 19px;
+    height: 19px;
+    position: absolute;
+    cursor: pointer;
+
+    left: 53.99%;
+    top: 71.70%;
+    border-radius: 50%;
+    background-color: transparent;
+    transition: 0.3s ease;
+    box-shadow: 0 0 14px 3px #FFD36C88;
+}
+
+.doorknob:hover {
+    box-shadow: 0 0 25px 10px #FFD36CAA;
+    transform: scale(1.18);
+}
+
+.doorknob:active {
+    transform: scale(0.88);
 }
