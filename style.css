@@ -242,3 +242,37 @@ body {
 .doorknob:active {
     transform: scale(0.88);
 }
+
+/* Contact Section Styling */
+#contact .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#contact .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#contact .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+#contact .modal-body a {
+    color: #6eafd1;
+}
+
+#contact .modal-body a:hover {
+    color: #B8E2FA;
+}
+
+#contact .btn-close {
+    position: absolute;
+    right: 16px;
+}
