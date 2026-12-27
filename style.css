@@ -276,3 +276,24 @@ body {
     position: absolute;
     right: 16px;
 }
+
+/* Resume Section Styling */
+#resume .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#resume .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#resume .modal-header {
+    position: relative;
+    justify-content: center;
+}
