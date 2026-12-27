@@ -65,13 +65,13 @@ to host my personal projects, the html source code.
             <nav aria-label="Main navigation">
                 <ul class="nav flex-column">
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Home</a>
+                        <a class="nav-link" href="#index.html">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#projects">Projects</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">About Me</a>
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#about">About Me</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" data-bs-toggle="modal" data-bs-target="#resume">Resume</a>
@@ -152,7 +152,7 @@ to host my personal projects, the html source code.
     <!-- Resume Section -->
      <section>
         <div class="modal fade" id="resume" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
                     <h4 class="modal-title">Resume</h4>
@@ -166,6 +166,40 @@ to host my personal projects, the html source code.
                 </div>
             </div>
         </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+     <section>
+        <div class="modal fade" id="about" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">About Me</h4>
+                </div>
+                    <div class="modal-body">
+                     <!-- To be added -->
+                      <p>Hello</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+     <section>
+        <div class="modal fade" id="projects" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Projects</h4>
+                </div>
+                    <div class="modal-body">
+                     <!-- To be added -->
+                      <p>Hello</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 </body>

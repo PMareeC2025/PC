@@ -10,7 +10,6 @@
     background-color: rgba(153, 147, 152, 0.453);
 }
 
-
 /* Hamburger Button - Appearance */
 .nav-container button {
     background-color: transparent;
@@ -71,6 +70,7 @@
     position: relative;
 }
 
+/* Body */
 body {
     margin: 0;
     padding: 0;
@@ -294,6 +294,61 @@ body {
 }
 
 #resume .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+/* About Section Styling */
+#about .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#about .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#about .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+#about .modal-body a {
+    color: #6eafd1;
+}
+
+#about .modal-body a:hover {
+    color: #B8E2FA;
+}
+
+#about .btn-close {
+    position: absolute;
+    right: 16px;
+}
+
+/* Project Section Styling */
+#projects .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#projects .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#projects .modal-header {
     position: relative;
     justify-content: center;
 }
