@@ -1,0 +1,187 @@
+/* Entrance Scene */
+#entrance {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background-image: url("images/inside-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+/* Navigation Container - Position */
+.nav-container {
+    position: fixed;
+    top: 17px;
+    right: 15px;
+    z-index: 1050;
+}
+
+.main-navigation {
+    background-color: rgba(153, 147, 152, 0.453);
+}
+
+/* Hamburger Button - Appearance */
+.nav-container button {
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* Hamburger Icon - Size and Color */
+.nav-container .bi-list {
+    font-size: 28px;
+    color: #F0DAB3;
+}
+
+/* Hamburger Button - Hover Effect */
+.nav-container button:hover {
+    background-color: #11100e;
+    border-radius: 8px;
+}
+
+/* Hamburger Button - Keyboard Focus */
+.nav-container button:focus-visible {
+    outline: 2px solid #E5BF86;
+    outline-offset: 3px;
+}
+
+.main-navigation .offcanvas-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:rgb(253, 225, 160);
+    font-size: 40px;
+}
+
+.main-navigation .nav-link {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:rgb(217, 198, 153);
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.main-navigation .nav-link:hover {
+    color: #E9CA7C;
+    transform: translateX(8px);
+    text-shadow: 0 0 12px #E9CA7C88;
+}
+
+/* Body */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Contact Section Styling */
+#contact .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#contact .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#contact .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+#contact .modal-body a {
+    color: #6eafd1;
+}
+
+#contact .modal-body a:hover {
+    color: #B8E2FA;
+}
+
+#contact .btn-close {
+    position: absolute;
+    right: 16px;
+}
+
+/* Resume Section Styling */
+#resume .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#resume .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#resume .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+/* About Section Styling */
+#about .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#about .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#about .modal-header {
+    position: relative;
+    justify-content: center;
+}
+
+#about .modal-body a {
+    color: #6eafd1;
+}
+
+#about .modal-body a:hover {
+    color: #B8E2FA;
+}
+
+#about .btn-close {
+    position: absolute;
+    right: 16px;
+}
+
+/* Project Section Styling */
+#projects .modal-content {
+    background-color: #1f290ed9;
+    color:#ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#projects .modal-title {
+    font-weight: bolder;
+    text-align: center;
+}
+
+#projects .modal-header {
+    position: relative;
+    justify-content: center;
+}

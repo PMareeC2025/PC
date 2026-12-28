@@ -1,0 +1,166 @@
+<!-- 
+Name: Patience Chowning
+Date: 12/27/2026
+Overview: This is the start of building the inside
+of the home for my website, the html source code.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap Add-in -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Patience's Study</title>
+
+    <!-- Personal CSS source - style.css -->
+    <link rel="stylesheet" href="inside.css">
+    <!-- GSAP Animation Library --> 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <!-- Bootstrap Javascript Bundle -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <!-- Personal Javascript source - script.js -->
+    <script src="inside.js" defer></script>
+</head>
+
+<body>
+
+<div class="nav-container">
+    <!-- Navigation Menu -->
+    <button type="button"
+            title="Menu"
+            aria-label="Open menu"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#portfolioMenu"
+            aria-controls="portfolioMenu">
+        <i class="bi bi-list"></i>
+    </button>
+</div>
+
+<!-- Offcanvas Navigation Menu -->
+<div class="offcanvas offcanvas-end main-navigation"
+    data-bs-backdrop="false"
+    tabindex="-1"
+    id="portfolioMenu"
+    aria-labelledby="portfolioMenuLabel">
+
+    <!-- Menu Header -->
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title"
+            id="portfolioMenuLabel">
+            Menu
+        </h5>
+    </div>
+
+    <!-- Menu Links -->
+        <div class="offcanvas-body">
+            <nav aria-label="Main navigation">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Outside</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#about">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Entrance Scene -->
+        <section id="entrance">
+        </section>
+    </main>
+
+    <!-- Contact Section -->
+    <section>
+        <div class="modal fade" id="contact" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Contact Me</h4>
+                </div>
+                    <div class="modal-body">
+                    <p><strong>Email: </strong><a href="mailto:pchowning2025@gmail.com">pchowning2025@gmail.com</a></p>
+                    <p><strong>Phone: </strong><a href="tel:+19378237300">937-823-7300</a></p>
+                    <p><strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/patience-chowning-640090266/">LinkedIn</a></p>
+                    <p><strong>GitHub: </strong><a href="https://github.com/PMareeC2025">GitHub</a></p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+     <section>
+        <div class="modal fade" id="resume" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Resume</h4>
+                </div>
+                    <div class="modal-body">
+                     <iframe src="images/Resume2027.pdf"
+                        width="100%"
+                        height="600px"
+                        title="My Resume">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+     <section>
+        <div class="modal fade" id="about" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">About Me</h4>
+                </div>
+                    <div class="modal-body">
+                     <!-- To be added -->
+                      <p>Hello</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+     <section>
+        <div class="modal fade" id="projects" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Projects</h4>
+                </div>
+                    <div class="modal-body">
+                     <!-- To be added -->
+                      <p>Hello</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
